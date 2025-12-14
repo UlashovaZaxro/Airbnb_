@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "compression": "^1.8.1",
+    "nuqs": "^2.8.5"
+  }
+}

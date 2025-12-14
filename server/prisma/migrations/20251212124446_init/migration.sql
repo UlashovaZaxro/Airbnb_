@@ -1,0 +1,2 @@
+-- CreateEnum
+CREATE TYPE "Type" AS ENUM ('APARTMENT', 'HOUSE');
